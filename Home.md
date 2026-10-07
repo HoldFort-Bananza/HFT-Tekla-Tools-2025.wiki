@@ -6,8 +6,17 @@ wtyczka — łączy się przez Tekla Open API z uruchomioną Teklą. Złożona
 2026-10-05 z trzech wcześniej osobnych programów; logika każdego skopiowana
 1:1.
 
-Stan na **2026-10-05, wydanie v0.1.0**. Tego dnia operator potwierdził przez
-GUI na żywym rysunku, że **działają wszystkie trzy zakładki**.
+Stan na **2026-10-07, wydanie v0.2.0**. 2026-10-05 operator potwierdził przez
+GUI na żywym rysunku, że **działają wszystkie trzy zakładki** (v0.1.0).
+
+---
+
+## Historia wersji
+
+| Wersja | Data | Zmiana |
+|---|---|---|
+| v0.2.0 | 2026-10-07 | RO: krótszy wymiar wcięcia stoi bliżej rury niż dłuższy. Gdy wybrany rząd wypada za dłuższym wymiarem zachodzącym zakresem — najdalszy wolny rząd przed nim (≥ 5 mm papieru od części), a gdy go brak, krótszy zajmuje rząd dłuższego, a ten i dalsze rzędy w tę stronę idą o rząd dalej (`Fixed`). **Pierwszy raz program przesuwa istniejące wymiary Tekli.** Brama przeszła na trzech rysunkach. Szczegóły: `RoAxis\AGENTS.md`, NA DALEJ pkt 32 (PR #7) |
+| v0.1.0 | 2026-10-05 | Trzy programy złożone w jedną aplikację z zakładkami, logika bez zmian |
 
 ---
 
@@ -72,7 +81,7 @@ czytelny.
 ## Repozytorium
 
 - Kod: [github.com/HoldFort-Bananza/HFT-Tekla-Tools-2025](https://github.com/HoldFort-Bananza/HFT-Tekla-Tools-2025)
-- Instalator: [Releases](https://github.com/HoldFort-Bananza/HFT-Tekla-Tools-2025/releases) — aktualnie **v0.1.0**
+- Instalator: [Releases](https://github.com/HoldFort-Bananza/HFT-Tekla-Tools-2025/releases) — aktualnie **v0.2.0**
 - Pełna baza wiedzy (z numerami rysunków testowych): `AGENTS.md` w repo oraz
   `AGENTS.md` w katalogu każdej zakładki.
 - Stare repo (`RO-Axis-Dimension-Remover`, `Radius-Dimention-Mover`,
