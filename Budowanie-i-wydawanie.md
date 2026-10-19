@@ -92,5 +92,6 @@ trwałego trybu konsolowego — [R – diagnostyka](R-7-Diagnostyka).
 
 - Tryby z `"[Mark]"` **otwierają rysunek na ekranie operatora** — nie
   puszczać w trakcie jego testu.
-- Nieznany przełącznik albo brak `[Mark]` uruchamia GUI, które blokuje
-  polecenie do timeoutu.
+- Nieznany przełącznik `--…` albo brak `[Mark]` kończy z kodem 1 i
+  komunikatem (od 2026-10-19; dawniej uruchamiał GUI, które blokowało
+  polecenie do timeoutu).
